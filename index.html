@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="DentaCare — Premium dental hospital offering world-class dental treatments with cutting-edge technology and compassionate care. Book your appointment today.">
+    <title>DentaCare — Premium Dental Hospital & Clinic</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.0.3"></script>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+
+<body>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- NAVIGATION                                   -->
+    <!-- ════════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar__inner">
+            <a href="#" class="navbar__logo">
+                <div class="navbar__logo-icon">
+                    <i class="ph-fill ph-tooth"></i>
+                </div>
+                <span class="navbar__logo-text">Denta<span class="text-accent">Care</span></span>
+            </a>
+
+            <ul class="navbar__links" id="navLinks">
+                <li><a href="#hero" class="navbar__link active">Home</a></li>
+                <li><a href="#services" class="navbar__link">Services</a></li>
+                <li><a href="#about" class="navbar__link">About</a></li>
+                <li><a href="#doctors" class="navbar__link">Doctors</a></li>
+                <li><a href="#testimonials" class="navbar__link">Reviews</a></li>
+                <li><a href="#contact" class="navbar__link">Contact</a></li>
+            </ul>
+
+            <div class="navbar__actions">
+                <a href="#appointment" class="btn btn--primary btn--sm">
+                    <i class="ph ph-calendar-plus"></i>
+                    Book Appointment
+                </a>
+                <button class="navbar__hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- HERO SECTION                                 -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero__bg-shapes">
+            <div class="hero__shape hero__shape--1"></div>
+            <div class="hero__shape hero__shape--2"></div>
+            <div class="hero__shape hero__shape--3"></div>
+        </div>
+
+        <div class="container hero__inner">
+            <div class="hero__content reveal">
+                <div class="hero__badge">
+                    <i class="ph-fill ph-star"></i>
+                    <span>Rated #1 Dental Hospital in the City</span>
+                </div>
+
+                <h1 class="hero__title">
+                    Your Smile,<br>
+                    Our <span class="text-gradient">Expertise.</span>
+                </h1>
+
+                <p class="hero__subtitle">
+                    Experience world-class dental care with cutting-edge technology,
+                    compassionate professionals, and a commitment to transforming
+                    smiles that last a lifetime.
+                </p>
+
+                <div class="hero__cta-group">
+                    <a href="#appointment" class="btn btn--primary btn--lg">
+                        <i class="ph ph-calendar-check"></i>
+                        Book Appointment
+                    </a>
+                    <a href="#services" class="btn btn--outline btn--lg">
+                        <i class="ph ph-arrow-down"></i>
+                        Explore Services
+                    </a>
+                </div>
+
+                <div class="hero__trust">
+                    <div class="hero__trust-avatars">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face"
+                            alt="Patient" class="hero__trust-avatar">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+                            alt="Patient" class="hero__trust-avatar">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face"
+                            alt="Patient" class="hero__trust-avatar">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face"
+                            alt="Patient" class="hero__trust-avatar">
+                    </div>
+                    <div class="hero__trust-text">
+                        <strong>15,000+</strong> Happy Patients
+                        <span class="hero__trust-stars">★★★★★</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero__visual reveal reveal--delay-1">
+                <div class="hero__image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=700&h=800&fit=crop"
+                        alt="Modern Dental Clinic" class="hero__image">
+                    <div class="hero__image-overlay"></div>
+                </div>
+
+                <!-- Floating stat cards -->
+                <div class="hero__float-card hero__float-card--1">
+                    <div class="hero__float-icon hero__float-icon--blue">
+                        <i class="ph-fill ph-users-three"></i>
+                    </div>
+                    <div>
+                        <div class="hero__float-number" data-target="15000">0</div>
+                        <div class="hero__float-label">Happy Patients</div>
+                    </div>
+                </div>
+
+                <div class="hero__float-card hero__float-card--2">
+                    <div class="hero__float-icon hero__float-icon--cyan">
+                        <i class="ph-fill ph-trophy"></i>
+                    </div>
+                    <div>
+                        <div class="hero__float-number" data-target="25">0</div>
+                        <div class="hero__float-label">Years Experience</div>
+                    </div>
+                </div>
+
+                <div class="hero__float-card hero__float-card--3">
+                    <div class="hero__float-icon hero__float-icon--green">
+                        <i class="ph-fill ph-seal-check"></i>
+                    </div>
+                    <div>
+                        <div class="hero__float-number" data-target="98">0</div>
+                        <div class="hero__float-label">% Success Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__scroll-indicator">
+            <div class="hero__scroll-mouse">
+                <div class="hero__scroll-dot"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- SERVICES SECTION                             -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Comprehensive <span class="text-gradient">Dental Care</span></h2>
+                <p class="section-desc">From routine check-ups to advanced cosmetic procedures, we provide a full
+                    spectrum of dental services under one roof.</p>
+            </div>
+
+            <div class="services__grid">
+                <div class="service-card reveal">
+                    <div class="service-card__icon">
+                        <i class="ph-duotone ph-tooth"></i>
+                    </div>
+                    <h3 class="service-card__title">General Dentistry</h3>
+                    <p class="service-card__desc">Comprehensive exams, cleanings, fillings, and preventive care to
+                        maintain your oral health.</p>
+                    <a href="#appointment" class="service-card__link">
+                        Learn More <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card reveal reveal--delay-1">
+                    <div class="service-card__icon service-card__icon--cyan">
+                        <i class="ph-duotone ph-smiley"></i>
+                    </div>
+                    <h3 class="service-card__title">Cosmetic Dentistry</h3>
+                    <p class="service-card__desc">Veneers, teeth whitening, and smile makeovers to give you the
+                        confidence to shine.</p>
+                    <a href="#appointment" class="service-card__link">
+                        Learn More <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card reveal reveal--delay-2">
+                    <div class="service-card__icon service-card__icon--purple">
+                        <i class="ph-duotone ph-align-bottom"></i>
+                    </div>
+                    <h3 class="service-card__title">Dental Implants</h3>
+                    <p class="service-card__desc">State-of-the-art implant solutions that look, feel, and function like
+                        natural teeth.</p>
+                    <a href="#appointment" class="service-card__link">
+                        Learn More <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-card__icon service-card__icon--green">
+                        <i class="ph-duotone ph-brackets-curly"></i>
+                    </div>
+                    <h3 class="service-card__title">Orthodontics</h3>
+                    <p class="service-card__desc">Braces, Invisalign, and aligners for perfectly aligned teeth and a
+                        beautiful bite.</p>
+                    <a href="#appointment" class="service-card__link">
+                        Learn More <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card reveal reveal--delay-1">
+                    <div class="service-card__icon service-card__icon--orange">
+                        <i class="ph-duotone ph-baby"></i>
+                    </div>
+                    <h3 class="service-card__title">Pediatric Dentistry</h3>
+                    <p class="service-card__desc">Gentle and friendly dental care designed specifically for children of
+                        all ages.</p>
+                    <a href="#appointment" class="service-card__link">
+                        Learn More <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card reveal reveal--delay-2">
+                    <div class="service-card__icon service-card__icon--rose">
+                        <i class="ph-duotone ph-first-aid-kit"></i>
+                    </div>
+                    <h3 class="service-card__title">Emergency Care</h3>
+                    <p class="service-card__desc">24/7 emergency dental services for urgent situations when you need
+                        care fast.</p>
+                    <a href="#appointment" class="service-card__link">
+                        Learn More <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- ABOUT / WHY CHOOSE US                        -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="about" id="about">
+        <div class="container about__inner">
+            <div class="about__image-col reveal">
+                <div class="about__image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=750&fit=crop"
+                        alt="Dental Treatment" class="about__image">
+                </div>
+                <div class="about__exp-badge">
+                    <span class="about__exp-number" data-target="25">0</span>
+                    <span class="about__exp-text">Years of<br>Excellence</span>
+                </div>
+            </div>
+
+            <div class="about__content reveal reveal--delay-1">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="section-title">A Legacy of <span class="text-gradient">Trusted Care</span></h2>
+                <p class="about__desc">
+                    For over two decades, DentaCare has been the region's most trusted dental hospital.
+                    We combine advanced technology with a warm, patient-first approach to deliver
+                    exceptional results every time.
+                </p>
+
+                <div class="about__features">
+                    <div class="about__feature">
+                        <div class="about__feature-icon">
+                            <i class="ph-fill ph-shield-check"></i>
+                        </div>
+                        <div>
+                            <h4>Advanced Technology</h4>
+                            <p>3D imaging, laser dentistry, and CAD/CAM for precise, painless treatments.</p>
+                        </div>
+                    </div>
+                    <div class="about__feature">
+                        <div class="about__feature-icon about__feature-icon--cyan">
+                            <i class="ph-fill ph-heart"></i>
+                        </div>
+                        <div>
+                            <h4>Patient-First Care</h4>
+                            <p>Personalized treatment plans, comfort-focused procedures, and follow-up support.</p>
+                        </div>
+                    </div>
+                    <div class="about__feature">
+                        <div class="about__feature-icon about__feature-icon--green">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <div>
+                            <h4>Certified Experts</h4>
+                            <p>Board-certified specialists with international training and recognition.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__stats">
+                    <div class="about__stat">
+                        <span class="about__stat-number" data-target="15000">0</span><span
+                            class="about__stat-suffix">+</span>
+                        <span class="about__stat-label">Patients Treated</span>
+                    </div>
+                    <div class="about__stat">
+                        <span class="about__stat-number" data-target="50">0</span><span
+                            class="about__stat-suffix">+</span>
+                        <span class="about__stat-label">Expert Dentists</span>
+                    </div>
+                    <div class="about__stat">
+                        <span class="about__stat-number" data-target="12">0</span>
+                        <span class="about__stat-label">Awards Won</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- DOCTORS SECTION                              -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Team</span>
+                <h2 class="section-title">Meet Our <span class="text-gradient">Specialists</span></h2>
+                <p class="section-desc">Our team of highly qualified dental professionals is dedicated to providing you
+                    with the best possible care.</p>
+            </div>
+
+            <div class="doctors__grid">
+                <div class="doctor-card reveal">
+                    <div class="doctor-card__image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=500&fit=crop&crop=face"
+                            alt="Dr. James Wilson" class="doctor-card__image">
+                        <div class="doctor-card__overlay">
+                            <div class="doctor-card__social">
+                                <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="ph-fill ph-twitter-logo"></i></a>
+                                <a href="#" aria-label="Email"><i class="ph-fill ph-envelope-simple"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3 class="doctor-card__name">Dr. James Wilson</h3>
+                        <p class="doctor-card__role">Chief Dental Surgeon</p>
+                        <p class="doctor-card__exp"><i class="ph ph-briefcase"></i> 20+ Years Experience</p>
+                    </div>
+                </div>
+
+                <div class="doctor-card reveal reveal--delay-1">
+                    <div class="doctor-card__image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=500&fit=crop&crop=face"
+                            alt="Dr. Sarah Chen" class="doctor-card__image">
+                        <div class="doctor-card__overlay">
+                            <div class="doctor-card__social">
+                                <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="ph-fill ph-twitter-logo"></i></a>
+                                <a href="#" aria-label="Email"><i class="ph-fill ph-envelope-simple"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3 class="doctor-card__name">Dr. Sarah Chen</h3>
+                        <p class="doctor-card__role">Cosmetic Dentist</p>
+                        <p class="doctor-card__exp"><i class="ph ph-briefcase"></i> 15+ Years Experience</p>
+                    </div>
+                </div>
+
+                <div class="doctor-card reveal reveal--delay-2">
+                    <div class="doctor-card__image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=500&fit=crop&crop=face"
+                            alt="Dr. Michael Patel" class="doctor-card__image">
+                        <div class="doctor-card__overlay">
+                            <div class="doctor-card__social">
+                                <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="ph-fill ph-twitter-logo"></i></a>
+                                <a href="#" aria-label="Email"><i class="ph-fill ph-envelope-simple"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3 class="doctor-card__name">Dr. Michael Patel</h3>
+                        <p class="doctor-card__role">Orthodontist</p>
+                        <p class="doctor-card__exp"><i class="ph ph-briefcase"></i> 12+ Years Experience</p>
+                    </div>
+                </div>
+
+                <div class="doctor-card reveal reveal--delay-3">
+                    <div class="doctor-card__image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1614608682850-e0d6ed316d47?w=400&h=500&fit=crop&crop=face"
+                            alt="Dr. Emily Rodriguez" class="doctor-card__image">
+                        <div class="doctor-card__overlay">
+                            <div class="doctor-card__social">
+                                <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="ph-fill ph-twitter-logo"></i></a>
+                                <a href="#" aria-label="Email"><i class="ph-fill ph-envelope-simple"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3 class="doctor-card__name">Dr. Emily Rodriguez</h3>
+                        <p class="doctor-card__role">Pediatric Dentist</p>
+                        <p class="doctor-card__exp"><i class="ph ph-briefcase"></i> 10+ Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- TESTIMONIALS SECTION                         -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our <span class="text-gradient">Patients Say</span></h2>
+                <p class="section-desc">Real stories from real patients who trusted us with their smiles.</p>
+            </div>
+
+            <div class="testimonials__carousel" id="testimonialCarousel">
+                <div class="testimonials__track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"DentaCare completely transformed my smile. The team was
+                            incredibly professional and made me feel comfortable throughout the entire process. I can't
+                            recommend them enough!"</p>
+                        <div class="testimonial-card__author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&crop=face"
+                                alt="Maria S." class="testimonial-card__avatar">
+                            <div>
+                                <div class="testimonial-card__name">Maria S.</div>
+                                <div class="testimonial-card__role">Smile Makeover Patient</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"The best dental experience I've ever had. The facility is
+                            state-of-the-art and the doctors truly care about their patients. My dental implants look
+                            and feel absolutely natural."</p>
+                        <div class="testimonial-card__author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face"
+                                alt="Robert K." class="testimonial-card__avatar">
+                            <div>
+                                <div class="testimonial-card__name">Robert K.</div>
+                                <div class="testimonial-card__role">Dental Implant Patient</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p class="testimonial-card__text">"My daughter used to be scared of dentists, but Dr. Rodriguez
+                            made her feel so safe and happy. Now she actually looks forward to her dental visits!
+                            Amazing pediatric care."</p>
+                        <div class="testimonial-card__author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face"
+                                alt="Jennifer L." class="testimonial-card__avatar">
+                            <div>
+                                <div class="testimonial-card__name">Jennifer L.</div>
+                                <div class="testimonial-card__role">Parent of Patient</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonials__controls">
+                    <button class="testimonials__btn" id="prevBtn" aria-label="Previous testimonial">
+                        <i class="ph ph-caret-left"></i>
+                    </button>
+                    <div class="testimonials__dots" id="testimonialDots"></div>
+                    <button class="testimonials__btn" id="nextBtn" aria-label="Next testimonial">
+                        <i class="ph ph-caret-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- APPOINTMENT SECTION                          -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="appointment" id="appointment">
+        <div class="container appointment__inner">
+            <div class="appointment__content reveal">
+                <span class="section-tag section-tag--light">Book Now</span>
+                <h2 class="section-title section-title--light">Ready for a <span class="text-gradient">Brighter
+                        Smile</span>?</h2>
+                <p class="appointment__desc">
+                    Schedule your appointment today and take the first step toward the smile you've always wanted.
+                    Our team is ready to welcome you.
+                </p>
+
+                <div class="appointment__perks">
+                    <div class="appointment__perk">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <span>Free Initial Consultation</span>
+                    </div>
+                    <div class="appointment__perk">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <span>Flexible Payment Plans</span>
+                    </div>
+                    <div class="appointment__perk">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <span>Same-Day Appointments</span>
+                    </div>
+                    <div class="appointment__perk">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <span>Insurance Accepted</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="appointment__form-wrapper reveal reveal--delay-1">
+                <form class="appointment__form" id="appointmentForm">
+                    <h3 class="appointment__form-title">Book Your Visit</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Needed</label>
+                        <select id="service" required>
+                            <option value="" disabled selected>Select a service</option>
+                            <option value="general">General Check-up</option>
+                            <option value="cosmetic">Cosmetic Dentistry</option>
+                            <option value="implants">Dental Implants</option>
+                            <option value="orthodontics">Orthodontics</option>
+                            <option value="pediatric">Pediatric Dentistry</option>
+                            <option value="emergency">Emergency Care</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Notes</label>
+                        <textarea id="message" rows="3" placeholder="Tell us about your concern..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--lg btn--full">
+                        <i class="ph ph-paper-plane-tilt"></i>
+                        Submit Appointment
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- CONTACT SECTION                              -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Visit Our <span class="text-gradient">Clinic</span></h2>
+                <p class="section-desc">We're here to help. Reach out to us anytime for inquiries or to schedule a
+                    visit.</p>
+            </div>
+
+            <div class="contact__grid">
+                <div class="contact-card reveal">
+                    <div class="contact-card__icon">
+                        <i class="ph-fill ph-map-pin"></i>
+                    </div>
+                    <h4 class="contact-card__title">Our Location</h4>
+                    <p class="contact-card__text">123 Smile Avenue, Medical District<br>New York, NY 10001</p>
+                </div>
+
+                <div class="contact-card reveal reveal--delay-1">
+                    <div class="contact-card__icon contact-card__icon--cyan">
+                        <i class="ph-fill ph-phone"></i>
+                    </div>
+                    <h4 class="contact-card__title">Call Us</h4>
+                    <p class="contact-card__text">+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                </div>
+
+                <div class="contact-card reveal reveal--delay-2">
+                    <div class="contact-card__icon contact-card__icon--green">
+                        <i class="ph-fill ph-clock"></i>
+                    </div>
+                    <h4 class="contact-card__title">Working Hours</h4>
+                    <p class="contact-card__text">Mon – Fri: 8:00 AM – 8:00 PM<br>Sat – Sun: 9:00 AM – 5:00 PM</p>
+                </div>
+
+                <div class="contact-card reveal reveal--delay-3">
+                    <div class="contact-card__icon contact-card__icon--purple">
+                        <i class="ph-fill ph-envelope-simple"></i>
+                    </div>
+                    <h4 class="contact-card__title">Email Us</h4>
+                    <p class="contact-card__text">hello@dentacare.com<br>appointments@dentacare.com</p>
+                </div>
+            </div>
+
+            <div class="contact__map reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215573!2d-73.9857!3d40.7484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzU0LjIiTiA3M8KwNTknMDguNSJX!5e0!3m2!1sen!2sus!4v1"
+                    width="100%" height="400" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" title="DentaCare Location Map">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- FOOTER                                       -->
+    <!-- ════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="navbar__logo">
+                        <div class="navbar__logo-icon">
+                            <i class="ph-fill ph-tooth"></i>
+                        </div>
+                        <span class="navbar__logo-text">Denta<span class="text-accent">Care</span></span>
+                    </a>
+                    <p class="footer__brand-desc">
+                        Transforming smiles with world-class dental care.
+                        Your trusted partner for a healthier, brighter smile.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><i
+                                class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><i
+                                class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><i
+                                class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube"><i
+                                class="ph-fill ph-youtube-logo"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__links-title">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__links-title">Our Services</h4>
+                    <ul class="footer__links">
+                        <li><a href="#services">General Dentistry</a></li>
+                        <li><a href="#services">Cosmetic Dentistry</a></li>
+                        <li><a href="#services">Dental Implants</a></li>
+                        <li><a href="#services">Orthodontics</a></li>
+                        <li><a href="#services">Emergency Care</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__newsletter">
+                    <h4 class="footer__links-title">Newsletter</h4>
+                    <p>Get dental tips and exclusive offers delivered to your inbox.</p>
+                    <form class="footer__newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn--primary btn--sm">
+                            <i class="ph ph-paper-plane-tilt"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 DentaCare. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="chatbot-config.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+
+</html>
